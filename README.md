@@ -41,13 +41,8 @@ source .venv/bin/activate  # On Mac/Linux
 pip install -r requirements.txt
 4️⃣ Add API Key
 Create a .env file in the project root and add:
-
-ini
-Copy
-Edit
+ 
 GOOGLE_API_KEY=your_gemini_api_key_here
 5️⃣ Run the App
-bash
-Copy
-Edit
+ 
 streamlit run app.py
